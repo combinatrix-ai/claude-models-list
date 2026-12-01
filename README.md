@@ -17,7 +17,7 @@ API. This project does not infer lifecycle, deprecation, retirement, or
 successor claims that Anthropic has not included in the response.
 
 <!-- BEGIN ANTHROPIC MODELS TABLE -->
-Last refreshed: `2026-11-30T08:37:49Z` (UTC).
+Last refreshed: `2026-12-01T16:13:22Z` (UTC).
 
 | Model | Model ID | Created | Max input tokens | Max output tokens |
 | --- | --- | --- | ---: | ---: |
@@ -35,7 +35,6 @@ Last refreshed: `2026-11-30T08:37:49Z` (UTC).
 | Claude Opus 4.6 | `claude-opus-4-6` | 2026-02-04 | 1,000,000 | 128,000 |
 | Claude Opus 4.5 | `claude-opus-4-5-20251101` | 2025-11-24 | 200,000 | 64,000 |
 | Claude Haiku 4.5 | `claude-haiku-4-5-20251001` | 2025-10-15 | 200,000 | 64,000 |
-| Claude Sonnet 4.5 | `claude-sonnet-4-5-20250929` | 2025-09-29 | 200,000 | 64,000 |
 <!-- END ANTHROPIC MODELS TABLE -->
 
 ## Machine-readable data
