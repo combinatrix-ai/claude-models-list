@@ -4,7 +4,7 @@
     "endpoint": "https://api.anthropic.com/v1/models",
     "documentation": "https://docs.anthropic.com/en/api/models-list"
   },
-  "retrieved_at": "2026-12-25T06:21:01Z",
+  "retrieved_at": "2026-12-26T06:08:15Z",
   "data": [
     {
       "type": "model",
